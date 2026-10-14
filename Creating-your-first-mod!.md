@@ -1,1 +1,7 @@
-You must first decide whether you want to do Content Patcher which is for adding things such as new items, NPCS, shops, quests, etc. (for more information look at the official [Content Patcher](https://stardewvalleywiki.com/Modding:Content_Patcher) page) or if you want to make a C# mod (for more information look at the official [C#](https://stardewvalleywiki.com/Modding:Modder_Guide/Get_Started) modding page).
+# Step 1 - Choosing Your Method
+
+Stardew Valley modding can be done by using one or both of these things:
+
+* **Content Patcher**
+
+This allows you to add things such as new items, NPCs, shops, quests, etc. It is done using JSON files and .png files when adding your assets.
