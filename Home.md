@@ -1,4 +1,6 @@
-This is made to assist with basic StardewValleyModding Api methods and processes. Also for specific methods used for Dragon Ball Valley.
+This is made to assist with basic Stardew Valley Modding API methods and processes. Also for specific methods used for Dragon Ball Valley.
 
-* hi
+* [Creating an mod](url)
+* [Stardew Valley Modding API](url)
+* [Dragon Ball Valley](url)
 
